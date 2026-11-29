@@ -7,7 +7,7 @@ This extension allows you to use Steam Inventory Helper (SIH) in the Mozilla Fir
 
 vibe-coded something, so if an error comes up, either throw the ZIP into Claude and describe your problem for it or write here: tg:ufint / e-mail: [ufint.github@gmail.com](mailto:ufint.github@gmail.com)
 
-** HOW TO INSTALL IN FIREFOX **
+# HOW TO INSTALL IN FIREFOX
 
 Unsigned add-ons can only be installed in Firefox Developer Edition / Nightly; regular Firefox requires signed extensions.
 
@@ -34,7 +34,7 @@ If the temporary copy is already loaded, remove it first. If the add-on doesn't 
 
 навайбкодил что то, если появилась ошибка, то либо закиньте zip в Claude и опишите ему проблему, либо напишите сюда: tg:ufint / e-mail: ufint.github@gmail.com
 
-** КАК УСТАНОВИТЬ В FIREFOX **
+# КАК УСТАНОВИТЬ В FIREFOX
 
 Неподписанные дополнения можно ставить только в Firefox Developer Edition / Nightly; обычный Firefox требует подписи.
 
