@@ -11,7 +11,7 @@ vibe-coded something, so if an error comes up, either throw the ZIP into Claude 
 
 Unsigned add-ons can only be installed in Firefox Developer Edition / Nightly; regular Firefox requires signed extensions.
 
-Firefox Developer Edition:
+**Firefox Developer Edition:**
 
 Download the latest archive from Releases.
 Extract it into a folder.
@@ -20,7 +20,7 @@ Click "Load Temporary Add-on" and select manifest.json from the extracted folder
 Click "Reload" if the sih.app website doesn't open.
 The add-on disappears after restarting Firefox — load it again.
 
-Firefox (RESETS AFTER CLOSING THE BROWSER):
+**Firefox (RESETS AFTER CLOSING THE BROWSER):**
 
 Open about:config, accept the warning, and set xpinstall.signatures.required to false.
 Rename the downloaded archive from .zip to .xpi.
@@ -38,7 +38,7 @@ If the temporary copy is already loaded, remove it first. If the add-on doesn't 
 
 Неподписанные дополнения можно ставить только в Firefox Developer Edition / Nightly; обычный Firefox требует подписи.
 
-Firefox Developer Edition:
+**Firefox Developer Edition:**
 1. Скачайте крайний архив из Releases.
 2. Распакуйте его в папку.
 3. Откройте about:debugging#/runtime/this-firefox в Firefox Developer Edition.
@@ -47,7 +47,7 @@ Firefox Developer Edition:
 
 После перезапуска Firefox дополнение исчезнет - загрузите его снова.
 
-Firefox (ПОСЛЕ ЗАКРЫТИЯ БРАУЗЕРА СБРАСЫВАЕТСЯ):
+**Firefox (ПОСЛЕ ЗАКРЫТИЯ БРАУЗЕРА СБРАСЫВАЕТСЯ):**
 1. Откройте about:config, подтвердите предупреждение и установите xpinstall.signatures.required = false.
 2. Переименуйте скачанный архив из .zip в .xpi.
 3. Откройте about:addons, нажмите на шестерёнку, затем "Установить дополнение из файла..." и выберите .xpi.
