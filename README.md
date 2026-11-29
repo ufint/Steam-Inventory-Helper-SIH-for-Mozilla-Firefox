@@ -13,19 +13,19 @@ Unsigned add-ons can only be installed in Firefox Developer Edition / Nightly; r
 
 **Firefox Developer Edition:**
 
-Download the latest archive from Releases.
-Extract it into a folder.
-Open about:debugging#/runtime/this-firefox in Firefox Developer Edition.
-Click "Load Temporary Add-on" and select manifest.json from the extracted folder.
-Click "Reload" if the sih.app website doesn't open.
-The add-on disappears after restarting Firefox — load it again.
+1. Download the latest archive from Releases.
+2. Extract it into a folder.
+3. Open about:debugging#/runtime/this-firefox in Firefox Developer Edition.
+4. Click "Load Temporary Add-on" and select manifest.json from the extracted folder.
+5. Click "Reload" if the sih.app website doesn't open.
+6. The add-on disappears after restarting Firefox — load it again.
 
 **Firefox (RESETS AFTER CLOSING THE BROWSER):**
 
-Open about:config, accept the warning, and set xpinstall.signatures.required to false.
-Rename the downloaded archive from .zip to .xpi.
-Open about:addons, click the gear icon, then "Install Add-on From File..." and select the .xpi file.
-If the temporary copy is already loaded, remove it first. If the add-on doesn't activate, restart Firefox.
+1. Open about:config, accept the warning, and set xpinstall.signatures.required to false.
+2. Rename the downloaded archive from .zip to .xpi.
+3. Open about:addons, click the gear icon, then "Install Add-on From File..." and select the .xpi file.
+4. If the temporary copy is already loaded, remove it first. If the add-on doesn't activate, restart Firefox.
 
 # **RUS**
 **РАСШИРЕНИЕ НЕ ГОТОВО И ЯВЛЯЕТСЯ КОСТЫЛЕМ НА ВРЕМЯ, КОТОРЫЙ НУЖНО ДОБАВЛЯТЬ КАЖДЫЙ РАЗ КОГДА ВЫ ОТКРЫВАЕТЕ FIREFOX**
